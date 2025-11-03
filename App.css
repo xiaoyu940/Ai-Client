@@ -1,0 +1,231 @@
+/* App.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #0f0f0f;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* 文件列表样式 */
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.file-item {
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.file-item:hover {
+  background: #2a2a2a;
+}
+
+.file-item.active {
+  background: #6366f1;
+  border-left-color: #4f46e5;
+}
+
+/* 新增：文件选中状态 */
+.file-item.selected {
+  background: rgba(16, 185, 129, 0.1) !important;
+  border-left-color: #10b981 !important;
+}
+
+.file-item.selected .file-name {
+  color: #10b981 !important;
+  font-weight: 500;
+}
+
+.file-item.parent {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), transparent);
+  border-left-color: #6366f1;
+}
+
+.file-item-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-icon {
+  font-size: 14px;
+  width: 20px;
+  text-align: center;
+}
+
+.file-name {
+  flex: 1;
+  font-size: 14px;
+  color: #ffffff;
+  overflow: hidden;
+  textOverflow: ellipsis;
+  whiteSpace: nowrap;
+}
+
+.file-size {
+  font-size: 11px;
+  color: #666;
+  background: #2a2a2a;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* 选中状态指示器 */
+.selection-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  margin-left: 4px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+  
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0);
+  }
+  
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2a2a2a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+/* 确保编辑器容器正确显示 */
+.editor-container .monaco-editor {
+  background: #0f0f0f !important;
+}
+
+.resize-handle:hover {
+  background-color: rgba(99, 102, 241, 0.3) !important;
+}
+
+.resize-handle:active {
+  background-color: rgba(99, 102, 241, 0.6) !important;
+}
+
+/* 拖动时的视觉反馈 */
+.sidebar.resizing {
+  transition: none !important;
+}
+
+/* 确保拖动条在折叠状态下隐藏 */
+.sidebar.collapsed .resize-handle {
+  display: none;
+}
+
+/* 添加旋转动画 */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 加载指示器 */
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* 改善错误显示 */
+.error-message {
+  background: rgba(220, 53, 69, 0.1);
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.success-message {
+  background: rgba(40, 167, 69, 0.1);
+  border: 1px solid rgba(40, 167, 69, 0.3);
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+/* Markdown 渲染样式 */
+.markdown-rendered {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.markdown-rendered h1 {
+  font-size: 2em;
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: 0.3em;
+}
+
+.markdown-rendered h2 {
+  font-size: 
+  
+  /* 在 App.css 中添加或修改以下样式 */
+
+/* 文件打开状态 */
+.file-item.active {
+  border-left-color: #6366f1 !important;
+  background: rgba(99, 102, 241, 0.1) !important;
+}
+
+/* 文件选中状态 */
+.file-item.selected {
+  border-left-color: #10b981 !important;
+  background: rgba(16, 185, 129, 0.1) !important;
+}
+
+.file-item.selected .file-name {
+  color: #10b981 !important;
+  font-weight: 500;
+}
+
+/* 同时打开和选中的状态 */
+.file-item.active.selected {
+  border-left-color: #8b5cf6 !important;
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.1), rgba(16, 185, 129, 0.1)) !important;
+}
